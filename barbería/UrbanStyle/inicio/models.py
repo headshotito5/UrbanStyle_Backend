@@ -2,7 +2,7 @@ from django.db import models
 from django.conf import settings
 from django_mongodb_backend.fields import ArrayField
 
-
+imagen = models.URLField(max_length=500, blank=True, null=True)
 class Barbero(models.Model):
     nombre = models.CharField(max_length=100)
     apellido = models.CharField(max_length=100)
